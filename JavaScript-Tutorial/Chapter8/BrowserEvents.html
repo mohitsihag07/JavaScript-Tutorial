@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Events</title>
+</head>
+<body>
+    <div class="container" onmouseenter="console.log('Mouse entered the container');" 
+    onclick ="console.log('Mouse clicked the container');">
+        <button onclick="alert('Hello'); let a = 6; console.log(a)">Click Me</button>
+    </div>
+
+    <script>
+        let c = document.getElementsByClassName("container")[0];
+        c.onclick = () => {
+            let b = document.getElementsByClassName("container")[0];
+           b.innerHTML = "You clicked the container!";
+        };
+    </script>
+</body>
+</html>

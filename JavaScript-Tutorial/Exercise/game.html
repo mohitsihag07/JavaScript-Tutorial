@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Snake Water Gun Game</title>
+</head>
+<body>
+  <script>
+    function playGame() {
+      const choices = ["S", "W", "G"];
+      const computerChoice = choices[Math.floor(Math.random() * 3)];
+
+      const userInput = prompt("Enter your choice:\nS for Snake\nW for Water\nG for Gun").toUpperCase();
+
+      if (!choices.includes(userInput)) {
+        alert("Invalid input! Please enter S, W, or G.");
+        return;
+      }
+
+      let result = "";
+
+      if (userInput === computerChoice) {
+        result = "It's a draw!";
+      } else if (
+        (userInput === "S" && computerChoice === "W") ||
+        (userInput === "W" && computerChoice === "G") ||
+        (userInput === "G" && computerChoice === "S")
+      ) {
+        result = "You win!";
+      } else {
+        result = "You lose!";
+      }
+
+      alert(
+        `You chose: ${userInput}\nComputer chose: ${computerChoice}\n${result}`
+      );
+    }
+
+    // Keep playing until the user cancels
+    while (confirm("Do you want to play Snake, Water, Gun?")) {
+      playGame();
+    }
+
+    alert("Thanks for playing!");
+  </script>
+</body>
+</html>

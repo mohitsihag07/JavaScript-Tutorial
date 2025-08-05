@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table without tbody</title>
+</head>
+<body>
+
+  <h2>Simple Table (No &lt;tbody&gt; written manually)</h2>
+
+  <table border="1">
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+    </tr>
+    <tr>
+      <td>Alice</td>
+      <td>22</td>
+    </tr>
+    <tr>
+      <td>Bob</td>
+      <td>25</td>
+    </tr>
+  </table>
+
+  <button onclick="checkTable()">Check for &lt;tbody&gt;</button>
+
+  <script>
+    function checkTable() {
+      const table = document.querySelector("table");
+      const hasTbody = table.getElementsByTagName("tbody").length > 0;
+
+      if (hasTbody) {
+        alert("<tbody> exists in DOM (added by browser automatically).");
+      } else {
+        alert("No <tbody> found.");
+      }
+    }
+  </script>
+
+</body>
+</html>

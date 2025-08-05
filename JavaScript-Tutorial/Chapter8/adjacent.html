@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id ="first">
+        I am a first element
+    </div>
+        <script>
+            first.insertAdjacentHTML("beforebegin", "<div class='new'>I am a beforebegin element</div>");
+            first.insertAdjacentHTML("beforeend", "<div class='new'>I am a beforeend element</div>");
+            first.insertAdjacentHTML("afterbegin", "<div class='new'>I am a afterbegin element</div>");
+            first.insertAdjacentHTML("afterend", "<div class='new'>I am a afterend element</div>");
+            
+
+            //node removal 
+            first.remove();
+        </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnerHTML</title>
+</head>
+<body>
+    <span id="span" hidden >I am Mohit Sihag</span>
+    <script>
+       
+        console.log(document.getElementsByTagName("span")[0]);
+
+        //console.dir(document.body);
+        console.dir(document.getElementsByTagName("span")[0]);
+
+        //tagName/ nodeName
+        console.log(document.body.firstChild.nodeName);
+        console.log(document.body.firstElementChild.nodeName);
+        console.log(span.innerHTML)
+        console.log(span.hasAttribute("style"));
+        console.log(span.getAttribute("hidden"));
+    </script>
+</body>
+</html>
